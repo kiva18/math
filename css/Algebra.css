@@ -4,11 +4,40 @@
     background-color: rgb(42, 35, 9);
     padding-top: 0.3px;
     padding-bottom: 0.3px;
-    margin:-9px;
-    position: relative
+    margin: -9px;
+    position: relative;
+    /*letter-spacing: 1px;*/
 }
 
-h1{
+.dropdown {
+    position: relative;
+    display: inline-block
+}
+
+.dropdown-content {
+    display: none;
+    text-decoration: none;
+    background-color: rgb(42, 35, 9);
+    width: 139px;
+    position: absolute;
+}
+
+.dropdown-content a {
+    display: block;
+    color: rgb(255, 255, 255);
+    padding: 7px;
+    text-decoration: none;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a:hover {
+    color: bisque
+}
+
+h1 {
     color: rgb(255, 255, 255);
     text-align: center;
 }
@@ -30,39 +59,88 @@ li {
     padding: 0 30px;
 }
 
-a{
+a {
     color: white;
     text-decoration: none;
     text-align: center;
 }
-a:hover{
+
+a:hover {
     color: bisque;
 }
 
-.tab{
-    padding-top: 20px;
+.backgroundphoto {
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
 }
 
-table{
+img {
+    width: 670px;
+}
+
+.tab {
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.4)
+}
+
+table {
     width: 100%;
     font-family: 'Times New Roman', Times, serif;
     border: 1px solid #ddd;
     border-collapse: collapse;
 }
 
-th{
-    padding-top: 5px;
-    padding-bottom: 5px;
+th {
+    padding: 15px;
     font-size: larger;
-    background-color: salmon;
-    color: white
+    background-color: rgb(46, 94, 78);
+    color: white;
+    letter-spacing: 0.5px;
 }
 
-tr:nth-child(even){background-color: #f2f2f2;}
-
-tr:hover {background-color: #ddd;}
-td{
+td {
+    padding: 20px 12px;
     text-align: center;
     font-size: large;
     padding: 5px;
+    box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+    color: black;
+    text-align: left;
+}
+
+tr:last-of-type {
+    border-bottom: 5px solid rgb(46, 94, 78);
+}
+
+table tr:hover {
+    background-color: #ddd;
+}
+
+table img {
+    width: 300px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    border-radius: 6px;
+    background: white;
+}
+
+.paragraph_elements {
+    color: rgb(42, 35, 9);
+    text-align: center;
+    padding: 10px 0;
+    margin: 20px 5px;
+    letter-spacing: 0.3px;
+    font-weight: normal;
 }

@@ -14,25 +14,840 @@
                 <a href="https://91neg.bg/" target="_blank"><img class="logo" src="./images/Neg-logo.png"></a>
                 <ul>
                     <li><a href="Algebra.html">Алгебра</a></li>
-                    <li><a href="Math.html">Геометрия</a></li>
+                    <div class="dropdown">
+                        <li class="dropbtn"><a href="Math.html">Геометрия</a></li>
+                        <div class="dropdown-content">
+                            <a href="Elements in a plane.html">Елементи в равнина</a>
+                            <a href="Triangle.html">Триъгълник</a>
+                            <a href="Quadrilateral.html">Четириъгълник</a>
+                            <a href="Circle.html">Окръжност</a>
+                            <a href="Stereometry.html">Стереометрия</a>
+                        </div>
+                    </div>
                 </ul>
             </div>
+            <div class="backgroundphoto"><img src="./images/background1.jpg"></div>
             <div class="tab">
                 <table border="2">
                     <tr>
-                        <th>Чертежи</th>
+                        <th>Символи и примери</th>
                         <th>Термини на български език</th>
                         <th>Термини на немски език</th>
                     </tr>
                     <tr>
-                        <td><img src="./images/#"></td>
-                        <td>Нещо <b>си</b></td>
-                        <td>Нещо<b>си</b></td>
+                        <td>a = b</td>
+                        <td><b>a</b> е равно на <b>b</b></td>
+                        <td><b>a</b> (ist) gleich <b>b</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>a
+                            < b</td>
+
+                                <td><b>a</b> е по-малко от <b>b</b></td>
+                                <td><b>a</b> (ist) kleiner (als) <b>b</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>a > b</td>
+                        <td><b>a</b> е по-голямо от <b>b</b></td>
+                        <td><b>a</b> (ist) größer (als) <b>b</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>a ≤ b</td>
+                        <td><b>a</b> е по-малко или равно на <b>b</b></td>
+                        <td><b>a</b> (ist) kleiner (oder) gleich <b>b</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>a ≥ b</td>
+                        <td><b>a</b> е по-голямо или равно на <b>b</b></td>
+                        <td><b>a</b> (ist) größer (oder) gleich <b>b</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>a ≠ b</td>
+                        <td><b>a</b> е различно от <b>b</b></td>
+                        <td><b>a</b> (ist) ungleich (nicht gleich) <b>b</b></td>
+                    </tr>
+
+                    <tr>
+                        <td>a + b</td>
+                        <td>
+                            <b>a</b> плюс <b>b</b><br> сума на числата <b>a</b> и <b>b</b><br>
+                            <b>a</b> – събираемо<br> събиране
+                        </td>
+                        <td>
+                            <b>a</b> plus <b>b</b><br> die Summe der Zahlen <b>a</b> und <b>b</b><br>
+                            <b>a</b> – der Summand<br> die Addition
+                        </td>
                     </tr>
                     <tr>
-                        <td>изображения/снимки</td>
-                        <td>изображения/снимки</td>
-                        <td>изображения/снимки</td>
+                        <td>a - b</td>
+                        <td>
+                            <b>a</b> минус <b>b</b><br> разлика на числата <b>a</b> и <b>b</b><br>
+                            <b>a</b> – умаляемо<br>
+                            <b>b</b> – умалител<br> изваждане
+                        </td>
+                        <td>
+                            <b>a</b> minus <b>b</b><br> die Differenz der Zahlen <b>a</b> und <b>b</b><br>
+                            <b>a</b> – der Minuend<br>
+                            <b>b</b> – der Subtrahend<br> die Subtraktion
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>a · b</td>
+                        <td>
+                            <b>a</b> по <b>b</b><br> произведение на числата <b>a</b> и <b>b</b><br>
+                            <b>a</b> – множител<br> умножение
+                        </td>
+                        <td>
+                            <b>a</b> mal <b>b</b><br> das Produkt der Zahlen <b>a</b> und <b>b</b><br>
+                            <b>a</b> – der Faktor<br> die Multiplikation
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>a : b</td>
+                        <td>
+                            <b>a</b> делено на <b>b</b><br> частно на числата <b>a</b> и <b>b</b><br>
+                            <b>a</b> – делимо<br>
+                            <b>b</b> – делител<br> делене
+                        </td>
+                        <td>
+                            <b>a</b> geteilt durch <b>b</b><br> der Quotient der Zahlen <b>a</b> und <b>b</b><br>
+                            <b>a</b> – der Dividend<br>
+                            <b>b</b> – der Divisor<br> die Division
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>a + b = b + a<br>a · b = b · a</td>
+                        <td>комутативен закон</td>
+                        <td>das kommutative Gesetz</td>
+                    </tr>
+
+                    <tr>
+                        <td>(a + b) + c = a + (b + c)<br>(a · b) · c = a · (b · c)</td>
+                        <td>асоциативен закон</td>
+                        <td>das assoziative Gesetz</td>
+                    </tr>
+
+                    <tr>
+                        <td>a · (b + c) = a · b + a · c</td>
+                        <td>дистрибутивен закон</td>
+                        <td>das distributive Gesetz</td>
+                    </tr>
+
+                    <tr>
+                        <td>a<sup>n</sup></td>
+                        <td>
+                            <b>a</b> на степен <b>n</b><br>
+                            <b>a</b> – основа<br>
+                            <b>n</b> – степенен показател<br> степен
+                        </td>
+                        <td>
+                            <b>a</b> hoch <b>n</b><br>
+                            <b>a</b> – die Basis<br>
+                            <b>n</b> – der Exponent<br> die Potenz<br> potenzieren
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            n\(\sqrt{a}\)
+                        </td>
+                        <td><b>n</b>-ти корен от <b>a</b><br>
+                            <b>a</b> – подкоренна величина<br>
+                            <b>n</b> – коренен показател<br> коренуване
+                        </td>
+                        <td>
+                            die <b>n</b>-te Wurzel aus <b>a</b><br>
+                            <b>a</b> – der Radikand<br>
+                            <b>n</b> – der Wurzelexponent<br> radizieren
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>log<sub>b</sub> a</td>
+                        <td>
+                            логаритъм от <b>a</b> при основа <b>b</b>
+                        </td>
+                        <td>
+                            der Logarithmus von <b>a</b> zur Basis <b>b</b>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>N</td>
+                        <td>
+                            множество на естествените числа
+                        </td>
+                        <td>
+                            die Menge der natürlichen Zahlen
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Z</td>
+                        <td>
+                            множество на целите числа
+                        </td>
+                        <td>
+                            die Menge der ganzen Zahlen
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>Q</td>
+                        <td>
+                            множество на рационалните числа
+                        </td>
+                        <td>
+                            die Menge der rationalen Zahlen
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>R</td>
+                        <td>
+                            множество на реалните числа
+                        </td>
+                        <td>
+                            die Menge der reellen Zahlen
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            <p>\(\frac{a}{b}\)</p>
+                            <p>\(\frac{3}{5}\)</p>
+                            <p>\(\frac{7}{8}\)</p>
+                        </td>
+                        <td>
+                            дроб<br> три пети, седем осми<br>
+                            <b>a</b> – числител<br>
+                            <b>b</b> – знаменател<br> дробна черта<br> разширявам дробта<br> съкращавам дробта<br> общ знаменател<br> най-малък общ знаменател<br> привеждам в общ знаменател<br> десетична дроб
+                        </td>
+                        <td>
+                            der Bruch<br> drei Fünftel, sieben Achtel<br>
+                            <b>a</b> – der Zähler<br>
+                            <b>b</b> – der Nenner<br> der Bruchstrich<br> den Bruch erweitern<br> den Bruch kürzen<br> der gemeinsame Nenner<br> der kleinste gemeinsame Nenner<br> auf den gemeinsamen (gleichen) Nenner bringen<br> der Dezimalbruch
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            <p> a =\(\frac{1}{a}\)</p>
+                        </td>
+                        <td>
+                            числото
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            <p>\(\frac{1}{a}\)</p> е реципрочно на <b>a</b>
+                        </td>
+                        <td>
+                            die Zahl
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            <p> a =\(\frac{1}{a}\)</p> ist der Kehrwert von <b>a</b>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>a : b</td>
+                        <td>
+                            отношение на числата <b>a</b> и <b>b</b>
+                        </td>
+                        <td>
+                            das Verhältnis der Zahlen <b>a</b> und <b>b</b>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>a : b = 2 : 3</td>
+                        <td>
+                            <b>a</b> се отнася към <b>b</b>, както 2 към 3
+                        </td>
+                        <td>
+                            <b>a</b> verhält sich zu <b>b</b> wie 2 zu 3
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2, 3, 5...</td>
+                        <td>
+                            просто число<br> делител
+                            <br> общ делител<br> най-голям общ делител
+                        </td>
+                        <td>
+                            die Primzahl<br> der Teiler<br> der gemeinsame Teiler<br> der größte gemeinsame Teiler
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>70 = 2 · 5 · 7</td>
+                        <td>
+                            разлагам на прости множители
+                        </td>
+                        <td>
+                            in Primfaktoren zerlegen
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>(a; b)</td>
+                        <td>
+                            интервал<br> отворен интервал от <b>a</b> до <b>b</b>
+                        </td>
+                        <td>
+                            das Intervall<br> das offene Intervall
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>[a; b]</td>
+                        <td>
+                            затворен интервал от <b>a</b> до <b>b</b>
+                        </td>
+                        <td>
+                            das (ab)geschlossene Intervall
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>(a; b]</td>
+                        <td>
+                            полуотворен интервал
+                        </td>
+                        <td>
+                            das halboffene Intervall, links offen,<br> rechts abgeschlossen
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>(-∞; +∞)</td>
+                        <td>
+                            интервал от минус безкрайност до<br> плюс безкрайност
+                        </td>
+                        <td>
+                            das Intervall minus unendlich plus<br> unendlich
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ax²y + 3xc - bcu² - 6</td>
+                        <td>
+                            алгебричен израз<br> полином<br> цял рационален израз
+                        </td>
+                        <td>
+                            der Term<br> das Polynom<br> der ganzrationale Term
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            <p>\(\frac{3x² - 5y}{5x + y²}\)</p>
+                        </td>
+                        <td>
+                            дробен израз
+                        </td>
+                        <td>
+                            der Bruchterm
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5x² - 2x + 6</td>
+                        <td>
+                            степен на полином<br> степента на полинома е 3
+                        </td>
+                        <td>
+                            der Grad des Polynoms<br> das Polynom ist dritten Grades
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4x²y + 5xy² - 2xy² + x²y = 5x²y + 3xy²</td>
+                        <td>
+                            събиране на подобни едночлени<br> (приведение)
+                        </td>
+                        <td>
+                            zusammenfassen
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>(2x - 1)(3 + xy) = 6x - 3 + 2x²y - xy</td>
+                        <td>умножение на многочлени</td>
+                        <td>ausmultiplizieren</td>
+                    </tr>
+                    <tr>
+                        <td>6x²y - 2xy² = 2xy(3x - y)</td>
+                        <td>изнасям общ множител пред скоби</td>
+                        <td>ausklammern</td>
+                    </tr>
+                    <tr>
+                        <td>2x²y - xy + 6x - 3 = (2x - 1)(3 + xy)</td>
+                        <td>разлагам на множители</td>
+                        <td>in Faktoren zerlegen</td>
+                    </tr>
+                    <tr>
+                        <td>x² - 5x + 6 = (x - 3)(x - 2)</td>
+                        <td>разлагам на линейни множители</td>
+                        <td>in lineare Faktoren zerlegen</td>
+                    </tr>
+                    <tr>
+                        <td>(a ± b)² = a² ± 2ab + b²<br>a³ + b³ = (a + b)(a² - ab + b²)</td>
+                        <td>формули за съкратено умножение</td>
+                        <td>binomische Formeln</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            </head>
+                            <p>
+                                \[ (a + b)^n = a^n + \frac{n}{1} a^{n-1} b + \frac{n(n-1)}{2} a^{n-2} b^2 + \dots + b^n \]
+                            </p>
+                        </td>
+                        <td>Нютонов бином</td>
+                        <td>der binomische Satz</td>
+                    </tr>
+                    <tr>
+
+                        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                        <p>
+                            <td>m<sub>A</sub> =\(\frac{a+b}{2}\)</p>
+                        </td>
+                        <td>средно аритметично</td>
+                        <td>das arithmetische Mittel</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script> m<sub>G</sub> = \(\sqrt{ab}\)</td>
+                        <td>средно геометрично</td>
+                        <td>das geometrische Mittel</td>
+                    </tr>
+                    <tr>
+                        <td>ax + b = c</td>
+                        <td>
+                            уравнение<br> неизвестно
+                            <br> корен на уравнението<br> линейно уравнение
+                        </td>
+                        <td>
+                            die Gleichung<br> die Variable<br> die Lösung det Gleichung<br> die lineare Gleichung
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ax² + bx + c = 0<br> x² + px + q = 0
+                        </td>
+                        <td>квадратно уравнение</td>
+                        <td>die quadratische Gleichung</td>
+                    </tr>
+                    <tr>
+                        <td>D = b² - 4ac</td>
+                        <td>дискриминанта</td>
+                        <td>die Diskriminante</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            \(ax^2 + bx + c = a\left(x + \frac{b}{2a}\right)^2 + c - \frac{b^2}{4a}\)
+                        </td>
+                        <td>отделяне на точен квадрат<br>уравнение от по-висока степен</td>
+                        <td>die quadratische Ergänzung<br> die Gleichung höheren Grades</td>
+                    </tr>
+                    <tr>
+                        <td>\(\sqrt{x² + 4x}\) = 3x - 1</td>
+                        <td>ирационално уравнение</td>
+                        <td>die Wurzelgleichung</td>
+                    </tr>
+                    <tr>
+                        <td>a<sup>x</sup> = b</td>
+                        <td>показателно уравнение</td>
+                        <td>die Exponentialgleichung</td>
+                    </tr>
+                    <tr>
+                        <td>log<sub>2</sub>(3x - 2) = 5</td>
+                        <td>логаритмично уравнение</td>
+                        <td>die logarithmische Gleichung</td>
+                    </tr>
+                    <tr>
+                        <td>sin x = a</td>
+                        <td>тригонометрично уравнение</td>
+                        <td>die trigonometrische Gleichung</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ax + b = c<br> dx + e = f
+                        </td>
+                        <td>
+                            система уравнения<br> система линейни уравнения с 2 неизвестни
+                        </td>
+                        <td>
+                            das Gleichungssystem<br> das lineare Gleichungssystem (LGS) mit 2 Variablen
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            ax² + bx + c = dy<br> ex + fy - y² = q
+                        </td>
+                        <td>система уравнения от втора степен</td>
+                        <td>das Gleichungssystem zweiten Grades</td>
+                    </tr>
+                    <tr>
+                        <td>ax + b ≤ c</td>
+                        <td>
+                            неравенство<br> решение на неравенство<br> линейно неравенство
+                        </td>
+                        <td>
+                            die Ungleichung<br> die Lösung der Ungleichung<br> die lineare Ungleichung
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>ax² + bx + c ≥ 0</td>
+                        <td>
+                            квадратно неравенство<br> неравенство от по-висока степен
+                        </td>
+                        <td>
+                            die quadratische Ungleichung<br> die Ungleichung höheren Grades
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>\(\sqrt{4x + 7}\) ≤ 3x - 2</td>
+                        <td>ирационално неравенство</td>
+                        <td>die Wurzelungleichung</td>
+                    </tr>
+                    <tr>
+                        <td>a<sup>x</sup>
+                            < b</td>
+                                <td>показателно неравенство</td>
+                                <td>die Exponentialungleichung</td>
+                    </tr>
+                    <tr>
+                        <td>log<sub>2</sub>(5x - 1)
+                            < 4</td>
+                                <td>логаритмично неравенство</td>
+                                <td>die logarithmische Ungleichung</td>
+                    </tr>
+                    <tr>
+                        <td>sin x ≤ a</td>
+                        <td>тригонометрично неравенство</td>
+                        <td>die trigonometrische Ungleichung</td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>1</sub>; a<sub>2</sub>; a<sub>3</sub>; ...... a<sub>n</sub>; ....</td>
+                        <td>числова редица</td>
+                        <td>die Zahlenfolge</td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>n</sub></td>
+                        <td>член на редицата</td>
+                        <td>das Folgenglied</td>
+                    </tr>
+                    <tr>
+                        <td>n</td>
+                        <td>номер на члена (на редицата)</td>
+                        <td>die Folgennummer</td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>n</sub> = n² + 2n - 5</td>
+                        <td>
+                            експлицитно задаване на редицата<br> (формула за общия член на редицата)
+                        </td>
+                        <td>die explizite Darstellung einer Folge</td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>n+1</sub> = 2a<sub>n-1</sub> - 3a<sub>n</sub>² + 3</td>
+                        <td>рекурсивно задаване на редицата</td>
+                        <td>die rekursive Darstellung einer Folge</td>
+                    </tr>
+                    <tr>
+                        <td>2; 5,3; 6; ......</td>
+                        <td>(строго) монотонно растяща редица</td>
+                        <td>die (streng) monoton wachsende Folge</td>
+                    </tr>
+                    <tr>
+                        <td>4; -2; -4; -7; ....</td>
+                        <td>(строго) монотонно намаляваща редица</td>
+                        <td>die (streng) monoton fallende Folge</td>
+                    </tr>
+                    <tr>
+                        <td>1; 4; 7; ....</td>
+                        <td>аритметична прогресия</td>
+                        <td>die arithmetische Folge</td>
+                    </tr>
+                    <tr>
+                        <td>3; 6; 12; ....</td>
+                        <td>геометрична прогресия</td>
+                        <td>die geometrische Folge</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+                            \(a_n = \frac{a_{n+1} + a_{n-1}}{2}\)
+                        </td>
+                        <td>
+                            Всеки член, след първия, на аритметична прогресия е средно аритметично на съседните си членове
+                        </td>
+                        <td>
+                            Jedes Folgenglied einer arithmetischen Folge ist das arithmetische Mittel seiner Nachbarglieder
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            \(a_n = \sqrt{a_{n-1} \cdot a_{n+1}}\)
+                        </td>
+                        <td>
+                            Всеки член, след първия, на геометрична прогресия е средно геометрично на съседните си членове
+                        </td>
+                        <td>
+                            Jedes Folgenglied einer geometrischen Folge ist das geometrische Mittel seiner Nachbarglieder
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            S<sub>n</sub> = a<sub>1</sub> + a<sub>2</sub> + ... + a<sub>n</sub>
+                        </td>
+                        <td>
+                            сума от първите <b>n</b> члена на редицата
+                        </td>
+                        <td>
+                            die (endliche) Reihe
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            \(S_n = \frac{a_1 + a_n}{2} \cdot n\) <br>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            \(S_n = \frac{2a_1 + (n-1)d}{2} \cdot n\)
+                        </td>
+                        <td>
+                            сума от първите <b>n</b> члена на аритметична прогресия
+                        </td>
+                        <td>
+                            die (endliche) arithmetische Reihe
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            \(S_n = a_1 \cdot \frac{q^n - 1}{q - 1}\)
+                        </td>
+                        <td>
+                            сума от първите <b>n</b> члена на геометрична прогресия
+                        </td>
+                        <td>
+                            die (endliche) geometrische Reihe
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            lim<sub>n&rarr;&infin;</sub> a<sub>n</sub> = g<br><br> |a
+                            <sub>n</sub> - g|
+                            < &epsilon; </td>
+                                <td>
+                                    граница на редица<br> редицата има граница <b>g</b><br> редицата клони към <b>g</b><br> лимес от <b>a<sub>n</sub></b> при <b>n</b> клонящо към безкрайност е <b>g</b><br><br> Числото <b>g</b> се нарича граница на редицата
+                                    (
+                                    <b>a<sub>n</sub></b>), ако за всяко <b>&epsilon; > 0</b> може да се намери число такова <b>n<sub>&epsilon;</sub></b>, че за всички членове с номер <b>n > n<sub>&epsilon;</sub></b> е изпълнено |a<sub>n</sub> - g|
+                                    < &epsilon;<br><br> сходяща редица<br> разходяща редица
+                                </td>
+                                <td>
+                                    der Grenzwert einer Folge<br>
+                                    <b>g</b> ist der Grenzwert der Folge<br> die Folge konvergiert gegen die Zahl <b>g</b><br> limes von <b>a<sub>n</sub></b> für <b>n</b> gegen unendlich ist gleich <b>g</b><br><br> Die Zahl <b>g</b> heißt Grenzwert der
+                                    Folge (<b>a<sub>n</sub></b>), wenn es zu jeder Zahl <b>&epsilon; > 0</b> eine Zahl <b>n<sub>&epsilon;</sub></b> gibt, so daß gilt: |a<sub>n</sub> - g|
+                                    < &epsilon;<br><br> die konvergente Folge<br> die divergente Folge
+                                </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            lim<sub>n&rarr;&infin;</sub> a<sub>n</sub> = 0
+                        </td>
+                        <td>
+                            безкрайно малка редица
+                        </td>
+                        <td>
+                            die Nullfolge
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>n</sub> &lt; A за всяко <b>n</b></b>
+                        </td>
+                        <td>
+                            редицата е ограничена отгоре<br>
+                            <b>A</b> - горна граница
+                        </td>
+                        <td>
+                            die Folge ist nach oben beschränkt<br>
+                            <b>A</b> - die obere Schranke
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>n</sub> &gt; B за всяко <b>n</b></b>
+                        </td>
+                        <td>
+                            редицата е ограничена отдолу<br>
+                            <b>A</b> - долна граница
+                        </td>
+                        <td>
+                            die Folge ist nach unten beschränkt<br>
+                            <b>A</b> - die untere Schranke
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>B &lt; a<sub>n</sub> &lt; A за всяко <b>n</b></td>
+                        <td>редицата е ограничена</td>
+                        <td>die Folge ist beschränkt</td>
+                    </tr>
+                    <tr>
+                        <td>a<sub>n</sub> = a<sub>1</sub>q<sup>n-1</sup>; |q| &lt; 1</td>
+                        <td>безкрайна геометрична прогресия</td>
+                        <td>die geometrische Reihe mit <b>|q| &lt; 1</b></td>
+                    </tr>
+                    <tr>
+                        <td>y = f(x)</td>
+                        <td>
+                            функция<br>
+                            <b>y</b> е равно на <b>f(x)</b><br> независима променлива<br> стойност на функцията<br> дефиниционна област на функцията<br> област на стойностите на функцията
+                        </td>
+                        <td>
+                            die Funktion<br>
+                            <b>y</b> gleich <b>f</b> von <b>x</b><br> die unabhängige Variable<br> der Funktionswert<br> der Definitionsbereich der Funktion<br> der Wertebereich der Funktion
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>f(x) = x³ - 3x + 4</td>
+                        <td>кубична функция</td>
+                        <td>der Funktionsterm</td>
+                    </tr>
+                    <tr>
+                        <td>x₁ &lt; x₂ &rArr; f(x₁) &lt; f(x₂)</td>
+                        <td>строго монотонно растяща функция</td>
+                        <td>die streng monoton wachsende Funktion</td>
+                    </tr>
+                    <tr>
+                        <td>x₁ &lt; x₂ &rArr; f(x₁) &gt; f(x₂)</td>
+                        <td>
+                            строго монотонно намаляваща функция<br> монотонна функция
+                        </td>
+                        <td>
+                            die streng monoton fallende Funktion<br> die monotone Funktion
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>f(-x) = f(x)</td>
+                        <td>четна функция</td>
+                        <td>die gerade Funktion</td>
+                    </tr>
+                    <tr>
+                        <td>f(-x) = -f(x)</td>
+                        <td>нечетна функция</td>
+                        <td>die ungerade Funktion</td>
+                    </tr>
+                    <tr>
+                        <td><img src="./images/sin_graph.png" alt="y = sin x graph"></td>
+                        <td>
+                            периодична функция<br> период на функция
+                        </td>
+                        <td>
+                            die periodische Funktion<br> die Periode der Funktion
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><img src="./images/coordinate_system.png" alt="Coordinate system graph"></td>
+                        <td>
+                            координатна система<br> координатна ос<br> абсцисна ос<br> ординатна ос<br> начало на координатната система<br> координата
+                            <br> графика на функция
+                        </td>
+                        <td>
+                            das Koordinatensystem<br> die Koordinatenachse<br> die <b>x</b>-Achse<br> die <b>y</b>-Achse<br> der Koordinatenursprung<br> die Koordinate<br> der Funktionsgraph
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>f(a) = b</td>
+                        <td>стойността на функцията в точката <b>а</b> е равна на <b>b</b></td>
+                        <td>der Funktionswert an der Stelle <b>a</b> ist gleich <b>b</b></td>
+                    </tr>
+                    <tr>
+                        <td>y = mx + b</td>
+                        <td>линейна функция</td>
+                        <td>die lineare Funktion</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="./images/slope_graph.png" alt="slope graph"><br>
+                        </td>
+                        <td>
+                            ъглов коефициент<br>m = (y₂ - y₁) / (x₂ - x₁) = tgα
+                        </td>
+                        <td>
+                            ΔABC das Steigungsdreieck<br> die Steigung
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            y = ax² + bx + c<br>
+                            <img src="./images/parabola_graph.png" alt="parabola graph">
+                        </td>
+                        <td>
+                            квадратна функция<br>
+                            <b>S</b> – връх на параболата<br> параболата е обърната нагоре/надолу<br>
+                            <b>A(x;0)</b> – пресечна точка с абсцисата
+                        </td>
+                        <td>
+                            die quadratische Funktion<br>
+                            <b>S</b> – der Scheitelpunkt der Parabel<br> die Parabel ist nach oben/nach unten geöffnet<br>
+                            <b>A(x;0)</b> – die Nullstelle<br>
+                            <b>a=1</b> – die Normalparabel
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>y = xⁿ</td>
+                        <td>степенна функция</td>
+                        <td>die Potenzfunktion</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            \(y = \sqrt[n]{x}\)
+                        </td>
+                        <td>корен <b>n</b>-ти от <b>x</b></td>
+                        <td>die Wurzelfunktion</td>
+                    </tr>
+                    <tr>
+                        <td>y = aˣ</td>
+                        <td>показателна функция</td>
+                        <td>die Exponentialfunktion</td>
+                    </tr>
+                    <tr>
+                        <td>y = logₐ x</td>
+                        <td>логаритмична функция</td>
+                        <td>die Logarithmusfunktion</td>
+                    </tr>
+                    <tr>
+                        <td>y = sin x</td>
+                        <td>функцията синус</td>
+                        <td>die Sinusfunktion</td>
+                    </tr>
+                    <tr>
+                        <td>y = cos x</td>
+                        <td>функцията косинус</td>
+                        <td>die Kosinusfunktion</td>
+                    </tr>
+                    <tr>
+                        <td>y = tgx</td>
+                        <td>
+                            функцията тангенс<br> тригонометрична функция
+                        </td>
+                        <td>
+                            die Tangensfunktion<br> die trigonometrische Funktion
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>y = a<sub>n</sub>x<sup>n</sup> + a<sub>n-1</sub>x<sup>n-1</sup> + ... + a<sub>1</sub>x + a<sub>0</sub></td>
+                        <td>цяла рационална функция</td>
+                        <td>die ganzrationale Funktion</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <script src="https://cdn.jsdelivr.net"></script>
+                            \(y = \frac{a_n x^n + a_{n-1} x^{n-1} + \dots + a_1 x + a_0}{b_m x^m + b_{m-1} x^{m-1} + \dots + b_1 x + b_0}\)
+                        </td>
+                        <td>дробна рационална функция</td>
+                        <td>die gebrochen-rationale Funktion</td>
                     </tr>
                 </table>
             </div>
